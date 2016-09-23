@@ -1,5 +1,5 @@
 Welcome to the ants wiki!
 
 - NLP notes
-  - word-vectors
-  - sim-verb
+  - [[word-vectors]]
+  - [[sim-verb]]
